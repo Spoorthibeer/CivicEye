@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+supabase
+pydantic-settings
+python-dotenv
+email-validator
+ultralytics
+easyocr
+imagehash
